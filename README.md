@@ -4,9 +4,6 @@
 
 [![Live Demo](https://img.shields.io/badge/Live_Portfolio-shivanandvn.vercel.app-emerald?style=for-the-badge&logo=vercel&logoColor=white)](https://shivanandvn.vercel.app/)
 [![React](https://img.shields.io/badge/React-19.2-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-
-
 
 <br />
 
