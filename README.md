@@ -3,7 +3,7 @@
 <div align="center">
 
 [![Live Demo](https://img.shields.io/badge/Live_Portfolio-shivanandvn.vercel.app-emerald?style=for-the-badge&logo=vercel&logoColor=white)](https://shivanandvn.vercel.app/)
-[![React](https://img.shields.io/badge/React-19.2-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+
 
 <br />
 
