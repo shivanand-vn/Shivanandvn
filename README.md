@@ -4,10 +4,7 @@
 
 [![Live Demo](https://img.shields.io/badge/Live_Portfolio-shivanandvn.vercel.app-emerald?style=for-the-badge&logo=vercel&logoColor=white)](https://shivanandvn.vercel.app/)
 
-
-<br />
-
-[🌐 Explore Live Application](https://shivanandvn.vercel.app/)• 
+[🌐 Explore Live Application](https://shivanandvn.vercel.app/)
 
 </div>
 
