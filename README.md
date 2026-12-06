@@ -21,9 +21,6 @@ This portfolio is crafted from the ground up to provide a smooth, fluid user exp
 ## 🚀 Key Features
 
 - **🌓 Dynamic Ambient Glow & Technical Grid**: Interactive dual-theme background utilizing `framer-motion` glowing orbs with architectural grid lines and cinematic vignette overlays.
-- **📱 Responsive Layout System**:
-  - **Desktop**: Clean 2-column bento-style project cards with intelligent auto-centering for trailing single items.
-  - **Mobile**: Polished 1-column layout with optimized spacing and zero badge collisions.
 - **🖼️ Auto-Scrolling Multi-Image Carousel**: Interactive project preview strips featuring smooth continuous auto-scrolling across high-resolution project UI screenshots.
 - **🔍 Comprehensive Project Details Modal**: Deep-dive modals presenting system architecture, challenge & resolution narratives, key metrics, and direct live/repo links.
 - **🏆 Event-Driven Achievement Highlighting**: Clicking client appreciation and award badges on projects smoothly scrolls directly to the corresponding certificate with a radiant pulse animation.
