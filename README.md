@@ -25,7 +25,6 @@ This portfolio is crafted from the ground up to provide a smooth, fluid user exp
 - **🔍 Comprehensive Project Details Modal**: Deep-dive modals presenting system architecture, challenge & resolution narratives, key metrics, and direct live/repo links.
 - **🏆 Event-Driven Achievement Highlighting**: Clicking client appreciation and award badges on projects smoothly scrolls directly to the corresponding certificate with a radiant pulse animation.
 - **⚡ Dual-Row Animated Skills Marquee**: Infinite moving logo ticker displaying full-stack capabilities with hover glow effects and tech tooltips.
-- **📄 Interactive In-App Resume Viewer**: Built-in PDF reader dialog with zoom controls, page-by-page navigation, full-screen expansion, and direct PDF download.
 
 ---
 
