@@ -55,39 +55,6 @@ This portfolio is crafted from the ground up to provide a smooth, fluid user exp
 
 ---
 
-## 📂 Project Architecture
-
-```plaintext
-Portfolio/
-├── public/
-│   ├── certificates/          # High-resolution credentials & appreciation letters
-│   ├── project-previews/      # Optimized project UI screenshots (.webp)
-│   ├── tech-logos/            # Tech stack SVG vectors
-│   └── resume.pdf             # Curated curriculum vitae
-├── src/
-│   ├── components/            # Reusable UI primitives & compound widgets
-│   │   ├── CertificateCard.tsx
-│   │   ├── CertificateModal.tsx
-│   │   ├── FeaturedProject.tsx       # Bento card with anti-collision badge header
-│   │   ├── LogoMarquee.tsx           # Dual-row infinite moving tech ticker
-│   │   ├── ProjectModal.tsx          # Full-screen project details deep-dive
-│   │   ├── ProjectPreviewStrip.tsx   # Continuous auto-scrolling preview strip
-│   │   ├── ResumeModal.tsx           # Interactive PDF viewer
-│   │   └── ThemeToggle.tsx           # Dark / Light mode switcher
-│   ├── data/
-│   │   └── portfolio.ts       # Central source of truth for portfolio content
-│   ├── sections/              # Page sections (Hero, About, Projects, Skills, Contact)
-│   ├── lib/                   # Utility helpers & scroll listeners
-│   ├── App.tsx                # Application root with dynamic ambient backgrounds
-│   └── main.tsx               # Entry point
-├── index.html                 # SEO metadata & fonts
-├── tailwind.config.js         # Custom theme colors, keyframes & animations
-├── vite.config.ts             # Vite build pipeline & server config
-└── package.json               # Dependencies & scripts
-```
-
----
-
 ## ⚡ Getting Started Locally
 
 ### Prerequisites
