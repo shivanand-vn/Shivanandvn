@@ -55,39 +55,6 @@ This portfolio is crafted from the ground up to provide a smooth, fluid user exp
 
 ---
 
-## ⚡ Getting Started Locally
-
-### Prerequisites
-- [Node.js](https://nodejs.org/) (version `18.x` or higher recommended)
-- `npm` or `pnpm`
-
-### Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/shivanand-vn/portfolio.git
-   cd portfolio
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Start the local development server:**
-   ```bash
-   npm run dev
-   ```
-   Open [http://localhost:5173](http://localhost:5173) in your browser to view the application.
-
-4. **Build for production:**
-   ```bash
-   npm run build
-   ```
-   The production-ready artifacts will be bundled in the `dist/` directory.
-
----
-
 ## 📬 Contact & Connect
 
 - **Email**: [shivanandvn.mca@gmail.com](mailto:shivanandvn.mca@gmail.com)
