@@ -10,22 +10,22 @@ const stats: StatItem[] = [
   {
     value: '6+',
     label: 'Projects Built & Deployed',
-    colorClass: 'from-emerald-600 to-teal-500 dark:from-emerald-400 dark:to-teal-300',
+    colorClass: 'from-emerald-600 to-teal-500',
   },
   {
-    value: '80%',
+    value: '90%',
     label: 'Manual Workflows Automated',
-    colorClass: 'from-blue-600 to-indigo-500 dark:from-blue-400 dark:to-indigo-300',
+    colorClass: 'from-blue-600 to-indigo-500',
   },
   {
     value: '100%',
     label: 'Database Integration & Accuracy',
-    colorClass: 'from-purple-600 to-pink-500 dark:from-purple-400 dark:to-pink-300',
+    colorClass: 'from-purple-600 to-pink-500',
   },
   {
     value: '99%',
     label: 'Client Satisfaction Rate',
-    colorClass: 'from-amber-600 to-orange-500 dark:from-amber-400 dark:to-orange-300',
+    colorClass: 'from-amber-600 to-orange-500',
   },
 ]
 
@@ -40,10 +40,10 @@ export default function StatsBanner() {
         className="glass-card rounded-2xl p-4 sm:p-5 md:p-6 relative overflow-hidden"
       >
         {/* Ambient background light inside the card */}
-        <div className="absolute -left-[10%] top-0 -z-10 h-32 w-32 rounded-full bg-emerald-500/5 blur-[50px] dark:bg-emerald-500/10" />
-        <div className="absolute -right-[10%] bottom-0 -z-10 h-32 w-32 rounded-full bg-purple-500/5 blur-[50px] dark:bg-purple-500/10" />
+        <div className="absolute -left-[10%] top-0 -z-10 h-32 w-32 rounded-full bg-emerald-500/5 blur-[50px]" />
+        <div className="absolute -right-[10%] bottom-0 -z-10 h-32 w-32 rounded-full bg-purple-500/5 blur-[50px]" />
 
-        <div className="grid grid-cols-2 gap-y-6 gap-x-2 md:grid-cols-4 md:gap-4 md:divide-x md:divide-zinc-200/50 md:dark:divide-zinc-800/50">
+        <div className="grid grid-cols-2 gap-y-6 gap-x-2 md:grid-cols-4 md:gap-4 md:divide-x md:divide-zinc-200/50">
           {stats.map((stat, idx) => (
             <motion.div
               key={stat.label}
@@ -56,7 +56,7 @@ export default function StatsBanner() {
               <span className={`bg-gradient-to-r ${stat.colorClass} bg-clip-text text-2xl sm:text-3xl lg:text-4xl font-black text-transparent tracking-tight`}>
                 {stat.value}
               </span>
-              <span className="mt-1.5 text-[11px] sm:text-xs font-semibold text-zinc-600 dark:text-zinc-400 leading-snug max-w-[150px]">
+              <span className="mt-1.5 text-[11px] sm:text-xs font-semibold text-zinc-600 leading-snug max-w-[150px]">
                 {stat.label}
               </span>
             </motion.div>

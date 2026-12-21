@@ -1,7 +1,6 @@
 import Navbar, { type NavItem } from '../components/Navbar'
 import Footer from '../components/Footer'
 import Background from '../components/Background'
-import { useTheme } from '../hooks/useTheme'
 import HeroSection from '../sections/HeroSection'
 import LogoMarquee from '../components/LogoMarquee'
 import AboutSection from '../sections/AboutSection'
@@ -15,8 +14,8 @@ import ContactSection from '../sections/ContactSection'
 
 const navItems: NavItem[] = [
   { id: 'about', label: 'About' },
-  { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Projects' },
+  { id: 'skills', label: 'Skills' },
   { id: 'experience', label: 'Experience' },
   { id: 'education', label: 'Education' },
   { id: 'certifications', label: 'Certifications' },
@@ -24,24 +23,22 @@ const navItems: NavItem[] = [
 ]
 
 export default function HomePage() {
-  const { theme, toggle } = useTheme()
-
   return (
     <div className="relative min-h-screen overflow-x-hidden">
       <Background />
 
-      <Navbar items={navItems} theme={theme} onToggleTheme={toggle} />
+      <Navbar items={navItems} />
 
       <main>
         <HeroSection />
         <LogoMarquee />
         <AboutSection />
-        
-        <SkillsSection />
 
         <StatsBanner />
         
         <ProjectsSection />
+        
+        <SkillsSection />
         
         <ExperienceSection />
         
