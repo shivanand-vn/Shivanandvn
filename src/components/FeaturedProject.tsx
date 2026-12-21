@@ -46,12 +46,12 @@ export default function FeaturedProject({ project, onOpenDetails, className }: P
       transition={{ duration: 0.4 }}
       onClick={onOpenDetails}
       className={[
-        'glass-card group relative flex flex-col overflow-hidden rounded-2xl sm:rounded-3xl border border-zinc-200/80 dark:border-zinc-800/80 bg-white/70 dark:bg-zinc-900/80 backdrop-blur-xl shadow-md sm:shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:border-emerald-500/40 cursor-pointer',
+        'glass-card group relative flex flex-col overflow-hidden rounded-2xl sm:rounded-3xl border border-zinc-200/80 bg-white/70 backdrop-blur-xl shadow-md sm:shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:border-emerald-500/40 cursor-pointer',
         className || '',
       ].join(' ')}
     >
       {/* Top Preview Image Container */}
-      <div className="relative w-full aspect-[16/10] overflow-hidden bg-zinc-950 border-b border-zinc-200/60 dark:border-zinc-800/60">
+      <div className="relative w-full aspect-[16/10] overflow-hidden bg-zinc-950 border-b border-zinc-200/60">
         {project.images?.length ? (
           <ProjectPreviewStrip images={project.images} />
         ) : (
@@ -115,21 +115,21 @@ export default function FeaturedProject({ project, onOpenDetails, className }: P
       <div className="flex flex-1 flex-col p-4 sm:p-5 md:p-6">
         {/* Category Eyebrow */}
         <div className="flex items-center justify-between gap-1.5">
-          <span className="font-mono text-[9px] sm:text-[10px] md:text-[11px] font-extrabold uppercase tracking-wider text-cyan-500 dark:text-cyan-400 truncate">
+          <span className="font-mono text-[9px] sm:text-[10px] md:text-[11px] font-extrabold uppercase tracking-wider text-cyan-500 truncate">
             {project.tag || 'FULL STACK'}
           </span>
-          <span className="text-[10px] font-medium text-zinc-400 dark:text-zinc-500 hidden md:inline opacity-0 group-hover:opacity-100 transition-opacity flex-shrink-0">
+          <span className="text-[10px] font-medium text-zinc-400 hidden md:inline opacity-0 group-hover:opacity-100 transition-opacity flex-shrink-0">
             Details ↗
           </span>
         </div>
 
         {/* Project Title: full name displayed completely without truncation */}
-        <h3 className="mt-1 sm:mt-1.5 text-sm sm:text-base lg:text-lg font-bold tracking-tight text-zinc-900 dark:text-zinc-50 group-hover:text-emerald-500 dark:group-hover:text-emerald-400 transition-colors leading-snug">
+        <h3 className="mt-1 sm:mt-1.5 text-sm sm:text-base lg:text-lg font-bold tracking-tight text-zinc-900 group-hover:text-emerald-500 transition-colors leading-snug">
           {project.title}
         </h3>
 
         {/* Short Description */}
-        <p className="mt-1.5 sm:mt-2 text-xs md:text-sm leading-relaxed text-zinc-500 dark:text-zinc-400 line-clamp-2 flex-1">
+        <p className="mt-1.5 sm:mt-2 text-xs md:text-sm leading-relaxed text-zinc-500 line-clamp-2 flex-1">
           {project.description}
         </p>
 
@@ -138,13 +138,13 @@ export default function FeaturedProject({ project, onOpenDetails, className }: P
           {project.tech.slice(0, 3).map((t) => (
             <span
               key={t}
-              className="inline-flex items-center px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-md sm:rounded-lg text-[9px] sm:text-[11px] font-semibold bg-zinc-100 dark:bg-zinc-800/80 border border-zinc-200/50 dark:border-zinc-700/50 text-zinc-700 dark:text-zinc-300"
+              className="inline-flex items-center px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-md sm:rounded-lg text-[9px] sm:text-[11px] font-semibold bg-zinc-100 border border-zinc-200/50 text-zinc-700"
             >
               {t}
             </span>
           ))}
           {project.tech.length > 3 && (
-            <span className="inline-flex items-center px-1.5 py-0.5 rounded-md sm:rounded-lg text-[9px] sm:text-[10px] font-semibold bg-zinc-100 dark:bg-zinc-800/50 border border-zinc-200/40 dark:border-zinc-700/40 text-zinc-500 dark:text-zinc-400">
+            <span className="inline-flex items-center px-1.5 py-0.5 rounded-md sm:rounded-lg text-[9px] sm:text-[10px] font-semibold bg-zinc-100 border border-zinc-200/40 text-zinc-500">
               +{project.tech.length - 3}
             </span>
           )}

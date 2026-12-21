@@ -12,15 +12,15 @@ export default function SectionHeading({ eyebrow, title, description, right }: P
     <div className="mb-10 flex items-end justify-between gap-6">
       <div className="max-w-2xl">
         {eyebrow ? (
-          <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-zinc-500 dark:text-zinc-400">
+          <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-zinc-500">
             {eyebrow}
           </p>
         ) : null}
-        <h2 className="text-2xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-3xl">
+        <h2 className="text-2xl font-semibold tracking-tight text-zinc-900 sm:text-3xl">
           {title}
         </h2>
         {description ? (
-          <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+          <p className="mt-3 text-sm leading-relaxed text-zinc-600">
             {description}
           </p>
         ) : null}

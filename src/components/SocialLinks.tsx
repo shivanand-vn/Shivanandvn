@@ -31,7 +31,7 @@ function IconLink({
       target="_blank"
       rel="noreferrer"
       aria-label={label}
-      className={`inline-flex ${sizes[size]} items-center justify-center rounded-full border border-zinc-200 bg-white/70 text-zinc-800 shadow-sm backdrop-blur transition-colors hover:bg-zinc-100 dark:border-zinc-800 dark:bg-zinc-950/40 dark:text-zinc-200 dark:hover:bg-zinc-900`}
+      className={`inline-flex ${sizes[size]} items-center justify-center rounded-full border border-zinc-200 bg-white/70 text-zinc-800 shadow-sm backdrop-blur transition-colors hover:bg-zinc-100`}
     >
       {children}
     </a>

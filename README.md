@@ -14,13 +14,13 @@
 
 Welcome to my personal developer portfolio repository! I'm **Shivanand Viranna Naganur**, an MCA Scholar & Software Developer passionate about building high-performance web applications, robust backend APIs, automated desktop systems, and applied computer vision solutions.
 
-This portfolio is crafted from the ground up to provide a smooth, fluid user experience with dark/light mode fluidity, micro-interactions, responsive bento grids, and interactive modal dialogs.
+This portfolio is crafted from the ground up to provide a smooth, fluid user experience with micro-interactions, responsive bento grids, and interactive modal dialogs.
 
 ---
 
 ## 🚀 Key Features
 
-- **🌓 Dynamic Ambient Glow & Technical Grid**: Interactive dual-theme background utilizing `framer-motion` glowing orbs with architectural grid lines and cinematic vignette overlays.
+- **✨ Ambient Glow & Technical Grid**: Layered iridescent bubble background with floating glass shapes, architectural grid lines, and subtle vignette overlays.
 - **🖼️ Auto-Scrolling Multi-Image Carousel**: Interactive project preview strips featuring smooth continuous auto-scrolling across high-resolution project UI screenshots.
 - **🔍 Comprehensive Project Details Modal**: Deep-dive modals presenting system architecture, challenge & resolution narratives, key metrics, and direct live/repo links.
 - **🏆 Event-Driven Achievement Highlighting**: Clicking client appreciation and award badges on projects smoothly scrolls directly to the corresponding certificate with a radiant pulse animation.

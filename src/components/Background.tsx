@@ -11,11 +11,11 @@ export default function Background() {
   return (
     <>
       {/* 1. Fixed Ambient Layer (Drifting bubbles, vignette) */}
-      <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-slate-50 dark:bg-zinc-950 transition-colors duration-300">
+      <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-slate-50">
         
-        {/* Light Mode Soft Iridescent Bubble Background */}
+        {/* Soft Iridescent Bubble Background */}
         {mounted && (
-          <div className="absolute inset-0 block dark:hidden opacity-98">
+          <div className="absolute inset-0 opacity-98">
             {/* Top Left Bubble (Yellow/Orange) */}
             <div className="absolute -left-[10%] -top-[10%] h-[600px] w-[600px] rounded-full bg-gradient-to-tr from-yellow-250/50 via-orange-200/45 to-pink-200/50 blur-[50px] animate-blob-drift-1" />
 
@@ -30,67 +30,53 @@ export default function Background() {
           </div>
         )}
 
-        {/* Dark Mode Cyber Nebula Background */}
-        {mounted && (
-          <div className="absolute inset-0 hidden dark:block">
-            {/* Top Left Nebula */}
-            <div className="absolute -left-[10%] -top-[10%] h-[550px] w-[550px] rounded-full bg-emerald-500/20 blur-[75px] animate-nebula-drift-1" />
-            
-            {/* Bottom Right Nebula */}
-            <div className="absolute -bottom-[10%] -right-[10%] h-[650px] w-[650px] rounded-full bg-purple-600/18 blur-[80px] animate-nebula-drift-2" />
-            
-            {/* Center Left Nebula */}
-            <div className="absolute left-[25%] top-[35%] h-[500px] w-[500px] rounded-full bg-indigo-500/15 blur-[75px] animate-nebula-drift-3" />
-          </div>
-        )}
-
         {/* Edge Vignette */}
-        <div className="absolute inset-0 bg-[radial-gradient(circle_800px_at_50%_50%,transparent_50%,rgba(0,0,0,0.01)_100%)] dark:bg-[radial-gradient(circle_800px_at_50%_50%,transparent_30%,rgba(0,0,0,0.4)_100%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_800px_at_50%_50%,transparent_50%,rgba(0,0,0,0.01)_100%)]" />
       </div>
 
       {/* 2. Floating Glass 3D Shapes Layer */}
       <div className="pointer-events-none fixed inset-0 -z-[9] overflow-hidden w-full h-full">
         {/* Soft grid masking for a high-end feel */}
-        <div className="absolute inset-0 h-full w-full bg-[linear-gradient(to_right,#00000002_1px,transparent_1px),linear-gradient(to_bottom,#00000002_1px,transparent_1px)] bg-[size:48px_48px] dark:bg-[linear-gradient(to_right,#ffffff01_1px,transparent_1px),linear-gradient(to_bottom,#ffffff01_1px,transparent_1px)]" />
+        <div className="absolute inset-0 h-full w-full bg-[linear-gradient(to_right,#00000002_1px,transparent_1px),linear-gradient(to_bottom,#00000002_1px,transparent_1px)] bg-[size:48px_48px]" />
         
         {mounted && (
           <>
             {/* Top Left Sphere */}
-            <div className="absolute top-[8%] left-[5%] h-24 w-24 glass-sphere animate-float-slow opacity-95 dark:opacity-50" />
+            <div className="absolute top-[8%] left-[5%] h-24 w-24 glass-sphere animate-float-slow opacity-95" />
 
             {/* Top Right Ring (Large, wraps around top right of card/profile image) */}
-            <div className="absolute -top-[5%] -right-[15%] h-[460px] w-[460px] glass-ring border-[36px] border-white/20 dark:border-zinc-800/20 animate-float-slow opacity-80 dark:opacity-40" />
+            <div className="absolute -top-[5%] -right-[15%] h-[460px] w-[460px] glass-ring border-[36px] border-white/20 animate-float-slow opacity-80" />
 
             {/* Middle Left Ring */}
-            <div className="absolute top-[45%] left-[8%] h-24 w-24 glass-ring border-[16px] border-white/35 dark:border-zinc-800/35 animate-float-fast opacity-95 dark:opacity-50" />
+            <div className="absolute top-[45%] left-[8%] h-24 w-24 glass-ring border-[16px] border-white/35 animate-float-fast opacity-95" />
 
             {/* Middle Right Sphere (Peeking from screen edge) */}
-            <div className="absolute top-[38%] -right-[3%] h-16 w-16 glass-sphere animate-float-medium opacity-95 dark:opacity-50" />
+            <div className="absolute top-[38%] -right-[3%] h-16 w-16 glass-sphere animate-float-medium opacity-95" />
 
             {/* Bottom Left Sphere */}
-            <div className="absolute bottom-[18%] left-[10%] h-32 w-32 glass-sphere animate-float-medium opacity-98 dark:opacity-55" />
+            <div className="absolute bottom-[18%] left-[10%] h-32 w-32 glass-sphere animate-float-medium opacity-98" />
 
             {/* Bottom Right Ring */}
-            <div className="absolute bottom-[10%] right-[5%] h-32 w-32 glass-ring border-[20px] border-white/25 dark:border-zinc-800/25 animate-float-fast opacity-85 dark:opacity-45" />
+            <div className="absolute bottom-[10%] right-[5%] h-32 w-32 glass-ring border-[20px] border-white/25 animate-float-fast opacity-85" />
 
             {/* Floating Developer Symbols (Right Side) */}
             {/* 1. Angle Brackets </> */}
-            <div className="absolute top-[22%] right-[18%] font-mono text-[56px] sm:text-[68px] font-bold text-emerald-500/20 dark:text-emerald-400/10 animate-float-slow select-none pointer-events-none filter drop-shadow-[0_2px_10px_rgba(16,185,129,0.05)]">
+            <div className="absolute top-[22%] right-[18%] font-mono text-[56px] sm:text-[68px] font-bold text-emerald-500/20 animate-float-slow select-none pointer-events-none filter drop-shadow-[0_2px_10px_rgba(16,185,129,0.05)]">
               &lt;/&gt;
             </div>
             
             {/* 2. Curly Braces {} */}
-            <div className="absolute top-[52%] right-[15%] font-mono text-[64px] sm:text-[76px] font-medium text-purple-500/20 dark:text-purple-400/10 animate-float-medium select-none pointer-events-none filter drop-shadow-[0_2px_10px_rgba(168,85,247,0.05)]">
+            <div className="absolute top-[52%] right-[15%] font-mono text-[64px] sm:text-[76px] font-medium text-purple-500/20 animate-float-medium select-none pointer-events-none filter drop-shadow-[0_2px_10px_rgba(168,85,247,0.05)]">
               {"{}"}
             </div>
 
             {/* 3. Semicolon ; */}
-            <div className="absolute top-[66%] right-[22%] font-mono text-[72px] sm:text-[84px] font-bold text-zinc-400/25 dark:text-zinc-650/15 animate-float-fast select-none pointer-events-none">
+            <div className="absolute top-[66%] right-[22%] font-mono text-[72px] sm:text-[84px] font-bold text-zinc-400/25 animate-float-fast select-none pointer-events-none">
               ;
             </div>
 
             {/* 4. Parentheses () */}
-            <div className="absolute top-[80%] right-[12%] font-mono text-[48px] sm:text-[60px] font-semibold text-zinc-400/20 dark:text-zinc-600/15 animate-float-slow select-none pointer-events-none">
+            <div className="absolute top-[80%] right-[12%] font-mono text-[48px] sm:text-[60px] font-semibold text-zinc-400/20 animate-float-slow select-none pointer-events-none">
               ()
             </div>
           </>
@@ -98,7 +84,7 @@ export default function Background() {
       </div>
 
       {/* 3. Central Glass Blur Barrier (Optimized: backdrop-blur removed to prevent dynamic render-repaint storm during scrolling) */}
-      <div className="pointer-events-none fixed inset-y-0 left-1/2 -translate-x-1/2 w-full max-w-[95vw] lg:max-w-6xl -z-[8] bg-slate-50/[0.02] dark:bg-zinc-950/[0.02] border-x border-zinc-200/5 dark:border-zinc-800/5" />
+      <div className="pointer-events-none fixed inset-y-0 left-1/2 -translate-x-1/2 w-full max-w-[95vw] lg:max-w-6xl -z-[8] bg-slate-50/[0.02] border-x border-zinc-200/5" />
     </>
   )
 }

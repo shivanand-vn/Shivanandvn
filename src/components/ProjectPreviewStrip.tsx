@@ -89,7 +89,7 @@ export default function ProjectPreviewStrip({ images }: { images: readonly Img[]
             e.stopPropagation()
             goRelative(-1)
           }}
-          className="pointer-events-auto inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/40 bg-white/80 text-zinc-900 shadow-sm backdrop-blur opacity-0 transition-opacity hover:bg-white group-hover:opacity-100 dark:border-zinc-700/40 dark:bg-zinc-950/60 dark:text-zinc-100 dark:hover:bg-zinc-950/80"
+          className="pointer-events-auto inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/40 bg-white/80 text-zinc-900 shadow-sm backdrop-blur opacity-0 transition-opacity hover:bg-white group-hover:opacity-100"
           aria-label="Previous preview"
         >
           <FiChevronLeft className="h-4 w-4" />
@@ -100,7 +100,7 @@ export default function ProjectPreviewStrip({ images }: { images: readonly Img[]
             e.stopPropagation()
             goRelative(1)
           }}
-          className="pointer-events-auto inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/40 bg-white/80 text-zinc-900 shadow-sm backdrop-blur opacity-0 transition-opacity hover:bg-white group-hover:opacity-100 dark:border-zinc-700/40 dark:bg-zinc-950/60 dark:text-zinc-100 dark:hover:bg-zinc-950/80"
+          className="pointer-events-auto inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/40 bg-white/80 text-zinc-900 shadow-sm backdrop-blur opacity-0 transition-opacity hover:bg-white group-hover:opacity-100"
           aria-label="Next preview"
         >
           <FiChevronRight className="h-4 w-4" />
@@ -108,7 +108,7 @@ export default function ProjectPreviewStrip({ images }: { images: readonly Img[]
       </div>
 
       <div className="absolute bottom-3 left-1/2 -translate-x-1/2">
-        <div className="flex items-center gap-1.5 rounded-full border border-white/30 bg-white/70 px-2.5 py-1.5 backdrop-blur dark:border-zinc-700/40 dark:bg-zinc-950/50">
+        <div className="flex items-center gap-1.5 rounded-full border border-white/30 bg-white/70 px-2.5 py-1.5 backdrop-blur">
           {images.map((_, i) => (
             <button
               key={i}
@@ -122,8 +122,8 @@ export default function ProjectPreviewStrip({ images }: { images: readonly Img[]
               className={[
                 'h-1.5 w-1.5 rounded-full transition-all',
                 i === index
-                  ? 'bg-zinc-900 w-3 dark:bg-white'
-                  : 'bg-zinc-400/60 hover:bg-zinc-500/70 dark:bg-zinc-500/50 dark:hover:bg-zinc-400/70',
+                  ? 'bg-zinc-900 w-3'
+                  : 'bg-zinc-400/60 hover:bg-zinc-500/70',
               ].join(' ')}
               aria-label={`Go to preview ${i + 1}`}
             />

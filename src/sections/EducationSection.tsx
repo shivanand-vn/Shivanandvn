@@ -5,7 +5,7 @@ import { portfolio } from '../data/portfolio'
 
 function Badge({ children }: { children: string }) {
   return (
-    <span className="inline-flex items-center rounded-full border border-zinc-200/60 bg-white/70 px-2.5 py-0.5 text-[9px] font-extrabold uppercase tracking-wide text-zinc-700 backdrop-blur dark:border-zinc-800/40 dark:bg-zinc-950/40 dark:text-zinc-200">
+    <span className="inline-flex items-center rounded-full border border-zinc-200/60 bg-white/70 px-2.5 py-0.5 text-[9px] font-extrabold uppercase tracking-wide text-zinc-700 backdrop-blur">
       {children}
     </span>
   )
@@ -51,11 +51,11 @@ export default function EducationSection() {
           {/* ══════════════ STATIC BACKGROUND TRACKS ═══════════════ */}
           {/* ========================================================= */}
           {/* Right vertical track */}
-          <div className="hidden md:block absolute right-0 top-[20%] bottom-[-24px] w-[2px] bg-zinc-200/50 dark:bg-zinc-800/50 rounded-full" />
+          <div className="hidden md:block absolute right-0 top-[20%] bottom-[-24px] w-[2px] bg-zinc-200/50 rounded-full" />
           {/* Bottom horizontal track */}
-          <div className="hidden md:block absolute right-0 left-0 bottom-[-24px] h-[2px] bg-zinc-200/50 dark:bg-zinc-800/50 rounded-full" />
+          <div className="hidden md:block absolute right-0 left-0 bottom-[-24px] h-[2px] bg-zinc-200/50 rounded-full" />
           {/* Left vertical track */}
-          <div className="hidden md:block absolute left-0 bottom-[-24px] top-[20%] w-[2px] bg-zinc-200/50 dark:bg-zinc-800/50 rounded-full" />
+          <div className="hidden md:block absolute left-0 bottom-[-24px] top-[20%] w-[2px] bg-zinc-200/50 rounded-full" />
 
 
           {/* ========================================================= */}
@@ -139,34 +139,34 @@ export default function EducationSection() {
                     <div className="glass-card glass-card-hover rounded-[2rem] p-6 flex h-full flex-col">
                       <div className="flex items-start justify-between gap-3">
                         <div className="flex items-start gap-3">
-                          <div className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
+                          <div className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-emerald-500/10 text-emerald-600">
                             <FiBookOpen className="h-5 w-5" />
                           </div>
                           <div className="space-y-1">
                             <div className="flex flex-wrap items-center gap-2">
-                              <p className="text-base font-bold text-zinc-900 dark:text-zinc-50 leading-tight">
+                              <p className="text-base font-bold text-zinc-900 leading-tight">
                                 {e.title}
                               </p>
                               {isCurrent ? <Badge>Current</Badge> : null}
                             </div>
-                            <p className="text-xs font-bold text-emerald-600 dark:text-emerald-400">
+                            <p className="text-xs font-bold text-emerald-600">
                               {e.org}
                             </p>
                           </div>
                         </div>
-                        <span className="mt-0.5 inline-flex shrink-0 items-center gap-1 text-[10px] font-bold text-zinc-400 dark:text-zinc-500">
+                        <span className="mt-0.5 inline-flex shrink-0 items-center gap-1 text-[10px] font-bold text-zinc-400">
                           <FiCalendar className="h-3.5 w-3.5" />
                           {isCurrent ? 'Current' : year || 'Completed'}
                         </span>
                       </div>
 
-                      <div className="mt-auto pt-6 flex flex-wrap items-center justify-between gap-3 text-xs text-zinc-500 dark:text-zinc-400">
+                      <div className="mt-auto pt-6 flex flex-wrap items-center justify-between gap-3 text-xs text-zinc-500">
                         <span className="inline-flex items-center gap-1.5 font-medium">
                           <FiMapPin className="h-3.5 w-3.5 text-zinc-400" />
                           {e.location}
                         </span>
                         {e.scoreBadge ? (
-                          <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-0.5 text-[10px] font-bold text-emerald-600 dark:text-emerald-400">
+                          <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-0.5 text-[10px] font-bold text-emerald-600">
                             <FiStar className="h-3 w-3" />
                             {e.scoreBadge}
                           </span>

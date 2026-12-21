@@ -66,7 +66,7 @@ export default function ProjectModal({ isOpen, onClose, project }: Props) {
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.94, y: 25 }}
               transition={{ type: 'spring', damping: 25, stiffness: 300 }}
-              className="pointer-events-auto relative flex max-h-[92vh] w-full max-w-3xl flex-col overflow-hidden rounded-3xl border border-zinc-200/80 dark:border-zinc-800/80 bg-white/95 dark:bg-zinc-900/95 shadow-2xl backdrop-blur-xl"
+              className="pointer-events-auto relative flex max-h-[92vh] w-full max-w-3xl flex-col overflow-hidden rounded-3xl border border-zinc-200/80 bg-white/95 shadow-2xl backdrop-blur-xl"
             >
               {/* Close Button */}
               <button
@@ -84,7 +84,7 @@ export default function ProjectModal({ isOpen, onClose, project }: Props) {
                 <div>
                   <div className="flex flex-wrap items-center gap-2 mb-2 pr-10">
                     {project.tag ? (
-                      <span className="font-mono text-[11px] font-extrabold uppercase tracking-widest text-cyan-500 dark:text-cyan-400">
+                      <span className="font-mono text-[11px] font-extrabold uppercase tracking-widest text-cyan-500">
                         {project.tag}
                       </span>
                     ) : null}
@@ -98,32 +98,32 @@ export default function ProjectModal({ isOpen, onClose, project }: Props) {
                           }
                         }}
                         title="Click to view related achievement in Achievements section"
-                        className="inline-flex items-center gap-1 rounded-full border border-amber-500/30 bg-amber-500/10 hover:bg-amber-500/20 px-2.5 py-0.5 text-[10px] font-bold text-amber-600 dark:border-amber-400/30 dark:bg-amber-400/15 dark:hover:bg-amber-400/25 dark:text-amber-400 transition-all cursor-pointer"
+                        className="inline-flex items-center gap-1 rounded-full border border-amber-500/30 bg-amber-500/10 hover:bg-amber-500/20 px-2.5 py-0.5 text-[10px] font-bold text-amber-600 transition-all cursor-pointer"
                       >
                         <span>{project.appreciationBadge}</span>
-                        <span className="text-[10px] text-amber-500 dark:text-amber-400 font-bold">↗</span>
+                        <span className="text-[10px] text-amber-500 font-bold">↗</span>
                       </button>
                     ) : null}
                   </div>
 
-                  <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold tracking-tight text-zinc-900 dark:text-zinc-50">
+                  <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold tracking-tight text-zinc-900">
                     {project.title}
                   </h2>
                 </div>
 
                 {/* Image Showcase */}
                 {project.images?.length ? (
-                  <div className="overflow-hidden rounded-2xl border border-zinc-200/80 dark:border-zinc-800/80 bg-zinc-950 shadow-inner">
+                  <div className="overflow-hidden rounded-2xl border border-zinc-200/80 bg-zinc-950 shadow-inner">
                     <ProjectPreviewStrip images={project.images} />
                   </div>
                 ) : null}
 
                 {/* Full Description */}
                 <div className="space-y-2">
-                  <h3 className="text-xs font-bold uppercase tracking-wider text-zinc-500 dark:text-zinc-400 font-mono">
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-zinc-500 font-mono">
                     Project Overview
                   </h3>
-                  <p className="text-sm sm:text-base leading-relaxed text-zinc-700 dark:text-zinc-300">
+                  <p className="text-sm sm:text-base leading-relaxed text-zinc-700">
                     {project.description}
                   </p>
                 </div>
@@ -131,16 +131,16 @@ export default function ProjectModal({ isOpen, onClose, project }: Props) {
                 {/* Key Highlights */}
                 {project.highlights?.length ? (
                   <div className="space-y-3">
-                    <h3 className="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 font-mono">
+                    <h3 className="text-xs font-bold uppercase tracking-wider text-emerald-600 font-mono">
                       Key Highlights & Architecture
                     </h3>
                     <div className="grid gap-2.5 sm:grid-cols-2">
                       {project.highlights.map((h) => (
                         <div
                           key={h}
-                          className="flex items-start gap-2.5 rounded-xl border border-zinc-200/60 dark:border-zinc-800/60 bg-zinc-50/80 dark:bg-zinc-800/40 p-3 text-xs leading-snug text-zinc-700 dark:text-zinc-200"
+                          className="flex items-start gap-2.5 rounded-xl border border-zinc-200/60 bg-zinc-50/80 p-3 text-xs leading-snug text-zinc-700"
                         >
-                          <FiCheckCircle className="mt-0.5 h-4 w-4 flex-shrink-0 text-emerald-500 dark:text-emerald-400" />
+                          <FiCheckCircle className="mt-0.5 h-4 w-4 flex-shrink-0 text-emerald-500" />
                           <span>{h}</span>
                         </div>
                       ))}
@@ -151,14 +151,14 @@ export default function ProjectModal({ isOpen, onClose, project }: Props) {
                 {/* Tech Stack */}
                 {project.tech?.length ? (
                   <div className="space-y-2.5">
-                    <h3 className="text-xs font-bold uppercase tracking-wider text-zinc-500 dark:text-zinc-400 font-mono">
+                    <h3 className="text-xs font-bold uppercase tracking-wider text-zinc-500 font-mono">
                       Technologies & Tools
                     </h3>
                     <div className="flex flex-wrap gap-2">
                       {project.tech.map((t) => (
                         <span
                           key={t}
-                          className="rounded-lg border border-zinc-200/80 dark:border-zinc-700/60 bg-zinc-100 dark:bg-zinc-800/80 px-3 py-1 text-xs font-semibold text-zinc-800 dark:text-zinc-200 shadow-sm"
+                          className="rounded-lg border border-zinc-200/80 bg-zinc-100 px-3 py-1 text-xs font-semibold text-zinc-800 shadow-sm"
                         >
                           {t}
                         </span>
@@ -169,7 +169,7 @@ export default function ProjectModal({ isOpen, onClose, project }: Props) {
               </div>
 
               {/* Modal Footer Actions */}
-              <div className="flex flex-wrap items-center justify-between gap-3 border-t border-zinc-200/80 dark:border-zinc-800/70 p-4 sm:p-6 bg-zinc-50/90 dark:bg-zinc-900/90">
+              <div className="flex flex-wrap items-center justify-between gap-3 border-t border-zinc-200/80 p-4 sm:p-6 bg-zinc-50/90">
                 <div className="flex flex-wrap items-center gap-2.5">
                   {project.links?.live ? (
                     <a
@@ -211,7 +211,7 @@ export default function ProjectModal({ isOpen, onClose, project }: Props) {
                 <button
                   type="button"
                   onClick={onClose}
-                  className="rounded-xl border border-zinc-300 dark:border-zinc-700/80 px-4 py-2 text-xs font-semibold text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200/60 dark:hover:bg-zinc-800 transition-colors"
+                  className="rounded-xl border border-zinc-300 px-4 py-2 text-xs font-semibold text-zinc-700 hover:bg-zinc-200/60 transition-colors"
                 >
                   Close
                 </button>

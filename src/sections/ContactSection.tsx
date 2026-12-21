@@ -20,19 +20,19 @@ function CopyRow({ label, value }: { label: string; value: string }) {
   }
 
   return (
-    <div className="flex items-center justify-between gap-3 rounded-2xl border border-zinc-200/60 bg-white/50 px-4 py-3 dark:border-zinc-800/40 dark:bg-zinc-900/30">
+    <div className="flex items-center justify-between gap-3 rounded-2xl border border-zinc-200/60 bg-white/50 px-4 py-3">
       <div className="min-w-0">
-        <p className="text-[10px] font-bold uppercase tracking-wider text-zinc-400 dark:text-zinc-500">
+        <p className="text-[10px] font-bold uppercase tracking-wider text-zinc-400">
           {label}
         </p>
-        <p className="mt-1 truncate text-xs font-bold text-zinc-800 dark:text-zinc-200">
+        <p className="mt-1 truncate text-xs font-bold text-zinc-800">
           {value}
         </p>
       </div>
       <button
         type="button"
         onClick={copy}
-        className="inline-flex h-8 w-8 flex-none items-center justify-center rounded-full border border-zinc-200 bg-white/80 text-zinc-800 shadow-sm backdrop-blur transition-all hover:bg-zinc-100 hover:border-emerald-500/20 dark:border-zinc-800 dark:bg-zinc-950/60 dark:text-zinc-200 dark:hover:bg-zinc-900"
+        className="inline-flex h-8 w-8 flex-none items-center justify-center rounded-full border border-zinc-200 bg-white/80 text-zinc-800 shadow-sm backdrop-blur transition-all hover:bg-zinc-100 hover:border-emerald-500/20"
         aria-label={`Copy ${label}`}
         title={copied ? 'Copied!' : 'Copy'}
       >
@@ -69,10 +69,10 @@ export default function ContactSection() {
           >
             <div className="glass-card glass-card-hover rounded-[2rem] p-6 sm:p-8 h-full flex flex-col justify-between gap-6">
               <div className="space-y-2">
-                <h3 className="text-base font-bold text-zinc-900 dark:text-zinc-50 leading-tight">
+                <h3 className="text-base font-bold text-zinc-900 leading-tight">
                   Reach Me Directly
                 </h3>
-                <p className="text-xs text-zinc-500 dark:text-zinc-400 leading-relaxed">
+                <p className="text-xs text-zinc-500 leading-relaxed">
                   Email is the best way for detailed messages. You can also quickly call me or connect on social platforms.
                 </p>
               </div>
@@ -90,10 +90,10 @@ export default function ContactSection() {
                 <CopyRow label="Phone Number" value={portfolio.phone} />
               </div>
 
-              <div className="flex flex-col gap-3 sm:flex-row border-t border-zinc-200/60 dark:border-zinc-800/40 pt-6">
+              <div className="flex flex-col gap-3 sm:flex-row border-t border-zinc-200/60 pt-6">
                 <Button
                   href={`mailto:${portfolio.email}`}
-                  className="w-full sm:w-auto text-xs px-5 py-2 shadow-lg shadow-emerald-500/10 dark:shadow-none"
+                  className="w-full sm:w-auto text-xs px-5 py-2 shadow-lg shadow-emerald-500/10"
                 >
                   <FiMail className="h-4 w-4 animate-pulse" />
                   Send Email Message
@@ -119,38 +119,38 @@ export default function ContactSection() {
           >
             <div className="glass-card glass-card-hover rounded-[2rem] p-6 sm:p-8 h-full flex flex-col justify-between">
               <div className="space-y-3">
-                <h3 className="text-base font-bold text-zinc-900 dark:text-zinc-50 leading-tight">
+                <h3 className="text-base font-bold text-zinc-900 leading-tight">
                   What I'm Looking For
                 </h3>
-                <p className="text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
+                <p className="text-xs leading-relaxed text-zinc-500">
                   A software development role where I can apply my skills in full-stack engineering and Python programming to build practical, error-free applications, collaborate with engineering teams, and solve critical production problems.
                 </p>
               </div>
 
               <div className="mt-6 flex flex-col gap-3.5">
-                <div className="rounded-2xl border border-zinc-200/60 bg-white/50 p-4 dark:border-zinc-800/40 dark:bg-zinc-900/30 flex gap-3.5 items-start">
-                  <div className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 shrink-0">
+                <div className="rounded-2xl border border-zinc-200/60 bg-white/50 p-4 flex gap-3.5 items-start">
+                  <div className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-purple-500/10 text-purple-600 shrink-0">
                     <FiArrowRight className="h-4 w-4" />
                   </div>
                   <div>
-                    <p className="text-[10px] font-bold uppercase tracking-wider text-zinc-400 dark:text-zinc-500">
+                    <p className="text-[10px] font-bold uppercase tracking-wider text-zinc-400">
                       Preferred Tech Focus
                     </p>
-                    <p className="mt-1 text-xs font-bold text-zinc-800 dark:text-zinc-250 leading-tight">
+                    <p className="mt-1 text-xs font-bold text-zinc-800 leading-tight">
                       Web Applications, REST APIs, Desktop Automation, Relational / NoSQL Database Structures
                     </p>
                   </div>
                 </div>
 
-                <div className="rounded-2xl border border-zinc-200/60 bg-white/50 p-4 dark:border-zinc-800/40 dark:bg-zinc-900/30 flex gap-3.5 items-start">
-                  <div className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 shrink-0">
+                <div className="rounded-2xl border border-zinc-200/60 bg-white/50 p-4 flex gap-3.5 items-start">
+                  <div className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-600 shrink-0">
                     <FiCheck className="h-4 w-4" />
                   </div>
                   <div>
-                    <p className="text-[10px] font-bold uppercase tracking-wider text-zinc-400 dark:text-zinc-500">
+                    <p className="text-[10px] font-bold uppercase tracking-wider text-zinc-400">
                       Core Strengths
                     </p>
-                    <p className="mt-1 text-xs font-bold text-zinc-800 dark:text-zinc-250 leading-tight">
+                    <p className="mt-1 text-xs font-bold text-zinc-800 leading-tight">
                       Rapid Prototyping, Automated Trip/Billing Document Generation, Clean and User-Friendly UIs
                     </p>
                   </div>

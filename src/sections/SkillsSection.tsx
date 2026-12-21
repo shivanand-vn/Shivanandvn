@@ -153,14 +153,14 @@ export default function SkillsSection() {
                     <div className={`inline-flex h-10 w-10 items-center justify-center rounded-2xl border ${g.colorClass}`}>
                       <g.icon className="h-5 w-5" />
                     </div>
-                    <h3 className="text-sm font-bold text-zinc-900 dark:text-zinc-50">
+                    <h3 className="text-sm font-bold text-zinc-900">
                       {g.label}
                     </h3>
                   </div>
                 </div>
 
                 {/* Layer Description */}
-                <p className="mt-4 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
+                <p className="mt-4 text-xs leading-relaxed text-zinc-500">
                   {g.desc}
                 </p>
 
@@ -181,13 +181,13 @@ export default function SkillsSection() {
                           borderColor: `${iconColor}50`
                         }}
                         transition={{ type: 'spring', stiffness: 450, damping: 25 }}
-                        className="flex items-center gap-2 rounded-xl border border-zinc-200/80 bg-white/50 px-3 py-2 text-zinc-700 shadow-sm dark:border-zinc-800/80 dark:bg-zinc-900/30 dark:text-zinc-300 dark:shadow-none transition-colors"
+                        className="flex items-center gap-2 rounded-xl border border-zinc-200/80 bg-white/50 px-3 py-2 text-zinc-700 shadow-sm transition-colors"
                       >
                         <span
                           className="text-base flex items-center justify-center transition-transform"
                           style={iconColor ? { color: iconColor } : {}}
                         >
-                          <Icon className={!iconColor ? 'text-zinc-600 dark:text-zinc-400' : ''} />
+                          <Icon className={!iconColor ? 'text-zinc-600' : ''} />
                         </span>
                         <span className="text-[11px] font-semibold tracking-wide">
                           {s}

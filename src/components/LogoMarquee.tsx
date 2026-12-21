@@ -99,8 +99,8 @@ export default function LogoMarquee() {
   return (
     <div className="relative w-full overflow-hidden py-2 sm:py-4 flex flex-col gap-2.5 sm:gap-4">
       {/* Edge gradient masks for beautiful fade-out effect */}
-      <div className="absolute left-0 top-0 bottom-0 w-12 sm:w-24 bg-gradient-to-r from-slate-50 to-transparent dark:from-zinc-950 pointer-events-none z-10" />
-      <div className="absolute right-0 top-0 bottom-0 w-12 sm:w-24 bg-gradient-to-l from-slate-50 to-transparent dark:from-zinc-950 pointer-events-none z-10" />
+      <div className="absolute left-0 top-0 bottom-0 w-12 sm:w-24 bg-gradient-to-r from-slate-50 to-transparent pointer-events-none z-10" />
+      <div className="absolute right-0 top-0 bottom-0 w-12 sm:w-24 bg-gradient-to-l from-slate-50 to-transparent pointer-events-none z-10" />
 
       {/* Row 1: Left to Right */}
       <div className="flex w-max items-center animate-marquee-reverse hover:[animation-play-state:paused] cursor-pointer" style={{ animationDuration: '92s' }}>
@@ -108,7 +108,7 @@ export default function LogoMarquee() {
           {row1Items.map((item, idx) => {
             const Icon = item.icon
             return (
-              <div key={`r1-1-${idx}`} className="flex items-center gap-2 sm:gap-3.5 select-none text-zinc-500 hover:text-zinc-800 dark:text-zinc-400 dark:hover:text-zinc-200 transition-colors">
+              <div key={`r1-1-${idx}`} className="flex items-center gap-2 sm:gap-3.5 select-none text-zinc-500 hover:text-zinc-800 transition-colors">
                 <Icon className="h-5 w-5 sm:h-8 sm:w-8 transition-transform duration-300 hover:scale-110" style={{ color: item.color }} />
                 <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wider sm:tracking-widest whitespace-nowrap">{item.name}</span>
               </div>
@@ -119,7 +119,7 @@ export default function LogoMarquee() {
           {row1Items.map((item, idx) => {
             const Icon = item.icon
             return (
-              <div key={`r1-2-${idx}`} className="flex items-center gap-2 sm:gap-3.5 select-none text-zinc-500 hover:text-zinc-800 dark:text-zinc-400 dark:hover:text-zinc-200 transition-colors">
+              <div key={`r1-2-${idx}`} className="flex items-center gap-2 sm:gap-3.5 select-none text-zinc-500 hover:text-zinc-800 transition-colors">
                 <Icon className="h-5 w-5 sm:h-8 sm:w-8 transition-transform duration-300 hover:scale-110" style={{ color: item.color }} />
                 <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wider sm:tracking-widest whitespace-nowrap">{item.name}</span>
               </div>
@@ -134,7 +134,7 @@ export default function LogoMarquee() {
           {row2Items.map((item, idx) => {
             const Icon = item.icon
             return (
-              <div key={`r2-1-${idx}`} className="flex items-center gap-2 sm:gap-3.5 select-none text-zinc-500 hover:text-zinc-800 dark:text-zinc-400 dark:hover:text-zinc-200 transition-colors">
+              <div key={`r2-1-${idx}`} className="flex items-center gap-2 sm:gap-3.5 select-none text-zinc-500 hover:text-zinc-800 transition-colors">
                 <Icon className="h-5 w-5 sm:h-8 sm:w-8 transition-transform duration-300 hover:scale-110" style={{ color: item.color }} />
                 <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wider sm:tracking-widest whitespace-nowrap">{item.name}</span>
               </div>
@@ -145,7 +145,7 @@ export default function LogoMarquee() {
           {row2Items.map((item, idx) => {
             const Icon = item.icon
             return (
-              <div key={`r2-2-${idx}`} className="flex items-center gap-2 sm:gap-3.5 select-none text-zinc-500 hover:text-zinc-800 dark:text-zinc-400 dark:hover:text-zinc-200 transition-colors">
+              <div key={`r2-2-${idx}`} className="flex items-center gap-2 sm:gap-3.5 select-none text-zinc-500 hover:text-zinc-800 transition-colors">
                 <Icon className="h-5 w-5 sm:h-8 sm:w-8 transition-transform duration-300 hover:scale-110" style={{ color: item.color }} />
                 <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wider sm:tracking-widest whitespace-nowrap">{item.name}</span>
               </div>

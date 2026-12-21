@@ -69,12 +69,12 @@ export default function AboutSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-60px' }}
               transition={{ duration: 0.4 }}
-              className="relative border-l-4 border-emerald-500/80 pl-6 dark:border-emerald-400/80"
+              className="relative border-l-4 border-emerald-500/80 pl-6"
             >
-              <h3 className="text-xl font-bold text-zinc-900 dark:text-zinc-50">
+              <h3 className="text-xl font-bold text-zinc-900">
                 Bridging academic knowledge with real-world builds
               </h3>
-              <p className="mt-4 text-base font-medium leading-relaxed text-zinc-700 dark:text-zinc-200">
+              <p className="mt-4 text-base font-medium leading-relaxed text-zinc-700">
                 {first}
               </p>
             </motion.div>
@@ -84,7 +84,7 @@ export default function AboutSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-60px' }}
               transition={{ duration: 0.4, delay: 0.1 }}
-              className="space-y-4 pl-7 text-sm leading-relaxed text-zinc-500 dark:text-zinc-400"
+              className="space-y-4 pl-7 text-sm leading-relaxed text-zinc-500"
             >
               {rest.map((p, i) => (
                 <p key={i}>{p}</p>
@@ -96,9 +96,9 @@ export default function AboutSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-60px' }}
               transition={{ duration: 0.4, delay: 0.2 }}
-              className="pt-6 border-t border-zinc-200/50 dark:border-zinc-800/50 pl-7 space-y-4"
+              className="pt-6 border-t border-zinc-200/50 pl-7 space-y-4"
             >
-              <h4 className="text-xs font-semibold tracking-wider text-zinc-400 dark:text-zinc-500 uppercase">
+              <h4 className="text-xs font-semibold tracking-wider text-zinc-400 uppercase">
                 Engineering Philosophy
               </h4>
               <div className="space-y-4">
@@ -108,10 +108,10 @@ export default function AboutSection() {
                       <item.icon className="h-3.5 w-3.5" />
                     </div>
                     <div>
-                      <h5 className="text-sm font-bold text-zinc-900 dark:text-zinc-100">
+                      <h5 className="text-sm font-bold text-zinc-900">
                         {item.title}
                       </h5>
-                      <p className="mt-1 text-xs text-zinc-500 dark:text-zinc-400 leading-relaxed">
+                      <p className="mt-1 text-xs text-zinc-500 leading-relaxed">
                         {item.desc}
                       </p>
                     </div>
@@ -137,11 +137,11 @@ export default function AboutSection() {
                   <div className={`inline-flex h-9 w-9 items-center justify-center rounded-xl border ${role.colorClass}`}>
                     <role.icon className="h-4 w-4" />
                   </div>
-                  <h4 className="text-sm font-bold text-zinc-900 dark:text-zinc-50">
+                  <h4 className="text-sm font-bold text-zinc-900">
                     {role.title}
                   </h4>
                 </div>
-                <p className="mt-3 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
+                <p className="mt-3 text-xs leading-relaxed text-zinc-500">
                   {role.desc}
                 </p>
               </motion.div>

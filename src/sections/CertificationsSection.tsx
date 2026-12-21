@@ -56,7 +56,7 @@ export default function CertificationsSection() {
         />
 
         <div className="mb-14">
-          <h3 className="mb-6 text-xs font-bold uppercase tracking-wider text-zinc-500 dark:text-zinc-400 border-l-2 border-emerald-500 pl-3">
+          <h3 className="mb-6 text-xs font-bold uppercase tracking-wider text-zinc-500 border-l-2 border-emerald-500 pl-3">
             Professional Recognition & Client Appreciations
           </h3>
           <div className="grid grid-cols-2 gap-2.5 sm:gap-4 md:gap-6 lg:gap-8">
@@ -99,7 +99,7 @@ export default function CertificationsSection() {
         </div>
 
         <div>
-          <h3 className="mb-6 text-xs font-bold uppercase tracking-wider text-zinc-500 dark:text-zinc-400 border-l-2 border-purple-500 pl-3">
+          <h3 className="mb-6 text-xs font-bold uppercase tracking-wider text-zinc-500 border-l-2 border-purple-500 pl-3">
             Technical Certifications & Hackathons
           </h3>
           <div className="grid grid-cols-2 gap-2.5 sm:gap-4 md:gap-6 lg:gap-8">

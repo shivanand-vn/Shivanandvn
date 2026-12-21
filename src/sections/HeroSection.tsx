@@ -13,8 +13,8 @@ export default function HeroSection() {
         {/* Water-Drop Glassmorphism Container Card */}
         <div className="water-drop-glass relative overflow-hidden rounded-[2.5rem] p-6 sm:p-10 lg:p-16 shadow-2xl">
           {/* Inside card glows */}
-          <div className="absolute -left-20 -top-20 h-40 w-40 rounded-full bg-emerald-500/5 dark:bg-emerald-500/10 blur-3xl" />
-          <div className="absolute -right-20 -bottom-20 h-40 w-40 rounded-full bg-purple-500/5 dark:bg-purple-500/10 blur-3xl" />
+          <div className="absolute -left-20 -top-20 h-40 w-40 rounded-full bg-emerald-500/5 blur-3xl" />
+          <div className="absolute -right-20 -bottom-20 h-40 w-40 rounded-full bg-purple-500/5 blur-3xl" />
 
           <div className="relative z-10 grid items-center gap-12 lg:grid-cols-12">
             
@@ -26,11 +26,11 @@ export default function HeroSection() {
                 transition={{ duration: 0.5 }}
                 className="flex flex-col items-start"
               >
-                <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/20 bg-emerald-500/5 px-3 py-1 text-xs font-semibold tracking-wide text-emerald-600 dark:border-emerald-500/30 dark:bg-emerald-500/10 dark:text-emerald-400">
+                <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/20 bg-emerald-500/5 px-3 py-1 text-xs font-semibold tracking-wide text-emerald-600">
                   ✨ MCA Scholar & Software Developer
                 </div>
                 
-                <h1 className="mt-5 text-4xl font-extrabold tracking-tight text-zinc-900 dark:text-white sm:text-5xl md:text-6xl leading-[1.1]">
+                <h1 className="mt-5 text-4xl font-extrabold tracking-tight text-zinc-900 sm:text-5xl md:text-6xl leading-[1.1]">
                   Hi, I am{' '}
                   <span className="text-gradient-emerald">
                     Shivanand
@@ -47,21 +47,21 @@ export default function HeroSection() {
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.1 }}
-                  className="mt-6 max-w-xl text-base leading-relaxed text-zinc-600 dark:text-zinc-350 sm:text-lg"
+                  className="mt-6 max-w-xl text-base leading-relaxed text-zinc-600 sm:text-lg"
                 >
                   I specialize in full-stack engineering and desktop automation, converting manual real-world operations into fast, clean, user-friendly digital systems.
                 </motion.p>
 
                 {/* Horizontal primary stack tags */}
                 <div className="mt-6 flex flex-wrap items-center gap-3">
-                  <span className="text-[10px] font-extrabold uppercase tracking-wider text-zinc-400 dark:text-zinc-500">
+                  <span className="text-[10px] font-extrabold uppercase tracking-wider text-zinc-400">
                     Primary Stack:
                   </span>
                   <div className="flex flex-wrap gap-1.5">
                     {['Python', 'React', 'Node.js', 'Express', 'MySQL', 'MongoDB'].map((tech) => (
                       <span
                         key={tech}
-                        className="rounded-full bg-white/70 dark:bg-zinc-900/40 border border-zinc-200/50 dark:border-zinc-800/40 px-3 py-1 text-xs font-semibold text-zinc-700 dark:text-zinc-350"
+                        className="rounded-full bg-white/70 border border-zinc-200/50 px-3 py-1 text-xs font-semibold text-zinc-700"
                       >
                         {tech}
                       </span>
@@ -79,7 +79,7 @@ export default function HeroSection() {
               >
                 <Button
                   onClick={() => scrollToId('contact')}
-                  className="w-full sm:w-auto shadow-lg shadow-emerald-500/15 dark:shadow-none"
+                  className="w-full sm:w-auto shadow-lg shadow-emerald-500/15"
                   ariaLabel="Scroll to contact"
                 >
                   <FiMail className="text-base" />
@@ -118,10 +118,10 @@ export default function HeroSection() {
                 <div className="absolute inset-[-20px] rounded-full bg-gradient-to-tr from-purple-500/10 via-sky-500/10 to-transparent blur-2xl animate-pulse-slow" />
                 
                 {/* Solid outer ring */}
-                <div className="absolute inset-[-16px] rounded-full border-2 border-white/60 dark:border-zinc-700/50 shadow-[0_0_20px_rgba(255,255,255,0.15)]" />
+                <div className="absolute inset-[-16px] rounded-full border-2 border-white/60 shadow-[0_0_20px_rgba(255,255,255,0.15)]" />
 
                 {/* Main Circular Portrait Container */}
-                <div className="relative h-full w-full overflow-hidden rounded-full border-[6px] border-white dark:border-zinc-800 bg-white/20 dark:bg-zinc-950/30 backdrop-blur-md shadow-[inset_0_2px_4px_rgba(255,255,255,0.45),0_15px_30px_rgba(0,0,0,0.1)] dark:shadow-[inset_0_1px_1px_rgba(255,255,255,0.05),0_20px_45px_rgba(0,0,0,0.55)]">
+                <div className="relative h-full w-full overflow-hidden rounded-full border-[6px] border-white bg-white/20 backdrop-blur-md shadow-[inset_0_2px_4px_rgba(255,255,255,0.45),0_15px_30px_rgba(0,0,0,0.1)]">
                   <img
                     src="/profile-shivanand.webp"
                     alt={portfolio.name}
