@@ -61,9 +61,3 @@ This portfolio is crafted from the ground up to provide a smooth, fluid user exp
 - **LinkedIn**: [linkedin.com/in/shivanandvn](https://www.linkedin.com/in/shivanandvn)
 - **GitHub**: [@shivanand-vn](https://github.com/shivanand-vn)
 - **Website**: [shivanandvn.vercel.app](https://shivanandvn.vercel.app/)
-
----
-
-<div align="center">
-  <sub>Designed & Developed by <b>Shivanand Viranna Naganur</b> • © 2026 All Rights Reserved</sub>
-</div>
