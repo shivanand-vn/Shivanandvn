@@ -69,7 +69,7 @@ export default function FeaturedProject({ project, onOpenDetails, className }: P
               <span className="relative inline-flex rounded-full h-1 w-1 sm:h-1.5 sm:w-1.5 bg-emerald-500" />
             </span>
             <span className="truncate">
-              {project.links?.live ? 'Live Demo' : project.tag || 'Project'}
+              {project.links?.live ? 'Live' : project.tag || 'Project'}
             </span>
           </div>
 
@@ -152,7 +152,7 @@ export default function FeaturedProject({ project, onOpenDetails, className }: P
 
         {/* Bottom Action Buttons: Both Demo and GitHub Repo Buttons */}
         <div className="mt-auto pt-3.5 sm:pt-4 flex items-center gap-2 sm:gap-2.5">
-          {/* Demo Button */}
+          {/* Live Button */}
           {project.links?.live ? (
             <a
               href={project.links.live}
@@ -162,7 +162,7 @@ export default function FeaturedProject({ project, onOpenDetails, className }: P
               className="flex-1 flex items-center justify-center gap-1.5 py-2 sm:py-2.5 px-3 rounded-xl font-bold text-xs sm:text-sm bg-emerald-400 hover:bg-emerald-300 text-zinc-950 shadow-sm sm:shadow-md shadow-emerald-500/20 hover:shadow-emerald-500/30 transition-all active:scale-[0.98] min-w-0"
             >
               <FiExternalLink className="h-3 w-3 sm:h-3.5 sm:w-3.5 flex-shrink-0" />
-              <span className="truncate">Demo</span>
+              <span className="truncate">Live</span>
             </a>
           ) : (
             <button
