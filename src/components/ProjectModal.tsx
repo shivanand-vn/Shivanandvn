@@ -179,7 +179,7 @@ export default function ProjectModal({ isOpen, onClose, project }: Props) {
                       className="inline-flex items-center gap-2 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-zinc-950 font-bold px-4 py-2 text-xs shadow-md transition-all active:scale-95"
                     >
                       <FiExternalLink className="h-4 w-4" />
-                      <span>Live Demonstration</span>
+                      <span>Live</span>
                     </a>
                   ) : null}
 
