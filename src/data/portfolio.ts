@@ -58,6 +58,42 @@ export const portfolio = {
       appreciationTargetId: 'appreciation-bkma',
     },
     {
+      title: 'Opsynera – Strategic Intelligence Advisory a Web page for Client engagement and Advertising',
+      tag: 'Web Platform',
+      images: [
+        { src: '/project-previews/opsynera-01.webp', alt: 'Opsynera landing page hero with interactive 3D Earth globe' },
+        { src: '/project-previews/opsynera-03.webp', alt: 'About Opsynera page featuring advisory overview and crest emblem' },
+        { src: '/project-previews/opsynera-04.webp', alt: 'Opsynera five-phase engagement process protocol' },
+        { src: '/project-previews/opsynera-05.webp', alt: 'Opsynera contact page and confidential advisory inquiry form' },
+        { src: '/project-previews/opsynera-02.webp', alt: 'Opsynera confidential engagement call-to-action and footer credits' },
+        { src: '/project-previews/opsynera-06.webp', alt: 'Opsynera admin panel services management dashboard' },
+        { src: '/project-previews/opsynera-07.webp', alt: 'Opsynera admin panel client inquiry responses tracker' },
+      ],
+      tech: [
+        'React',
+        'Three.js',
+        'Tailwind CSS',
+        'Framer Motion',
+        'React Router',
+        'Firebase',
+        'Cloud Firestore',
+        'Vite',
+        'Cloudflare Pages',
+      ],
+      description:
+        'Corporate intelligence advisory web platform featuring an interactive 3D Earth globe, splash-to-navbar crest animation, Cloud Firestore inquiry intake, and a database-authorized real-time Admin Panel for managing services, industries, and client responses.',
+      links: {
+        github: 'https://github.com/shivanand-vn/opsynera-strategic-intelligence',
+        live: 'https://opsynerasia.in/',
+      },
+      highlights: [
+        'Interactive 3D intelligence globe built with Three.js, React Three Fiber, and Drei',
+        'Seamless splash-to-navbar logo flight transition and responsive multi-page UI with Framer Motion',
+        'Cloud Firestore inquiry submission pipeline validated by strict production Firestore security rules',
+        'Deployed on Cloudflare Pages with security headers, asset caching rules, and Node 22 runtime configuration',
+      ],
+    },
+    {
       title: 'SV Pharma – Pharmacy Management System',
       tag: 'E-commerce',
       images: [

@@ -46,6 +46,7 @@ This portfolio is crafted from the ground up to provide a smooth, fluid user exp
 | Project | Category | Tech Stack | Highlights |
 | :--- | :--- | :--- | :--- |
 | **[BKMA](https://bkma.in/)** | Production Web Application | React, Firebase, Tailwind CSS, Cloudflare | 🏆 **Client Appreciation** • Official portal for Bulletin of Kerala Mathematics Association. Global readership across 25+ countries. |
+| **[Opsynera](https://opsynerasia.in/)** | Corporate Web Platform | React, Three.js, Tailwind CSS, Framer Motion, React Router, Firebase, Cloud Firestore, Vite, Cloudflare Pages | Interactive 3D Earth globe, splash-to-navbar crest animation, Firestore inquiry intake, and a real-time authorized Admin Panel. |
 | **SV Pharma** | Full-Stack Healthcare | React, Node.js, Express, MongoDB, Tailwind | 🏆 **Client Appreciation** • Enterprise pharmacy ERP managing 500+ medicines, real-time inventory alerts, and instant invoice printing. |
 | **Transport Management** | Desktop Logistics | Python, Tkinter, MySQL, ReportLab | 🏆 **Client Appreciation** • Automated freight and logistics billing; reduced manual entry by 80% with 100% billing accuracy. |
 | **Vehicle Dent Detection** | Deep Learning / AI | Python, TensorFlow, Keras, OpenCV, MobileNetV2 | Automated automotive damage appraisal with 88% validation accuracy for insurance claim pipelines. |
