@@ -24,7 +24,6 @@ This portfolio is crafted from the ground up to provide a smooth, fluid user exp
 - **🖼️ Auto-Scrolling Multi-Image Carousel**: Interactive project preview strips featuring smooth continuous auto-scrolling across high-resolution project UI screenshots.
 - **🔍 Comprehensive Project Details Modal**: Deep-dive modals presenting system architecture, challenge & resolution narratives, key metrics, and direct live/repo links.
 - **🏆 Event-Driven Achievement Highlighting**: Clicking client appreciation and award badges on projects smoothly scrolls directly to the corresponding certificate with a radiant pulse animation.
-- **⚡ Dual-Row Animated Skills Marquee**: Infinite moving logo ticker displaying full-stack capabilities with hover glow effects and tech tooltips.
 
 ---
 
