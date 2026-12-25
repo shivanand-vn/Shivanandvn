@@ -23,22 +23,33 @@ export default function ProjectsSection() {
           }
         />
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6">
           {portfolio.projects.map((p, idx) => {
-            const isLastSingle =
-              idx === portfolio.projects.length - 1 &&
-              portfolio.projects.length % 2 === 1
+            const total = portfolio.projects.length
+            const remainder2 = total % 2
+            const remainder3 = total % 3
+
+            const posClasses: string[] = ['lg:col-span-2']
+
+            if (remainder2 === 1 && idx === total - 1) {
+              posClasses.push(
+                'md:col-span-2 md:w-full md:max-w-[calc(50%-0.75rem)] md:mx-auto lg:max-w-none lg:mx-0',
+              )
+            }
+
+            if (remainder3 === 1 && idx === total - 1) {
+              posClasses.push('lg:col-start-3')
+            } else if (remainder3 === 2) {
+              if (idx === total - 2) posClasses.push('lg:col-start-2')
+              if (idx === total - 1) posClasses.push('lg:col-start-4')
+            }
 
             return (
               <FeaturedProject
                 key={p.title}
                 project={p}
                 onOpenDetails={() => setSelectedProject(p)}
-                className={
-                  isLastSingle
-                    ? 'md:col-span-2 md:w-full md:max-w-[calc(50%-0.75rem)] lg:max-w-[calc(50%-1rem)] md:mx-auto'
-                    : ''
-                }
+                className={posClasses.join(' ')}
               />
             )
           })}
