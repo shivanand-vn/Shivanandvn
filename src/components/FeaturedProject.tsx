@@ -95,12 +95,12 @@ export default function FeaturedProject({ project, onOpenDetails, className }: P
                 ) : project.appreciationBadge.includes('Best Performer') ? (
                   <>
                     <span>Best Performer</span>
-                    <span className="hidden md:inline"> – UI MasterLine</span>
+                    <span className="hidden md:inline lg:hidden"> – UI MasterLine</span>
                   </>
                 ) : project.appreciationBadge.includes('INCOMEX') ? (
                   <>
                     <span>INCOMEX 2026</span>
-                    <span className="hidden md:inline"> & CHE’TECH</span>
+                    <span className="hidden md:inline lg:hidden"> & CHE’TECH</span>
                   </>
                 ) : (
                   project.appreciationBadge.replace('🏆', '').trim()
@@ -112,46 +112,14 @@ export default function FeaturedProject({ project, onOpenDetails, className }: P
       </div>
 
       {/* Card Information Body */}
-      <div className="flex flex-1 flex-col p-4 sm:p-5 md:p-6">
-        {/* Category Eyebrow */}
-        <div className="flex items-center justify-between gap-1.5">
-          <span className="font-mono text-[9px] sm:text-[10px] md:text-[11px] font-extrabold uppercase tracking-wider text-cyan-500 truncate">
-            {project.tag || 'FULL STACK'}
-          </span>
-          <span className="text-[10px] font-medium text-zinc-400 hidden md:inline opacity-0 group-hover:opacity-100 transition-opacity flex-shrink-0">
-            Details ↗
-          </span>
-        </div>
-
+      <div className="flex flex-1 flex-col p-3.5 sm:p-4">
         {/* Project Title: full name displayed completely without truncation */}
-        <h3 className="mt-1 sm:mt-1.5 text-sm sm:text-base lg:text-lg font-bold tracking-tight text-zinc-900 group-hover:text-emerald-500 transition-colors leading-snug">
+        <h3 className="text-sm sm:text-base font-bold tracking-tight text-zinc-900 group-hover:text-emerald-500 transition-colors leading-snug">
           {project.title}
         </h3>
 
-        {/* Short Description */}
-        <p className="mt-1.5 sm:mt-2 text-xs md:text-sm leading-relaxed text-zinc-500 line-clamp-2 flex-1">
-          {project.description}
-        </p>
-
-        {/* Tech Stack Chips */}
-        <div className="mt-2.5 sm:mt-3.5 flex flex-wrap gap-1 sm:gap-1.5">
-          {project.tech.slice(0, 3).map((t) => (
-            <span
-              key={t}
-              className="inline-flex items-center px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-md sm:rounded-lg text-[9px] sm:text-[11px] font-semibold bg-zinc-100 border border-zinc-200/50 text-zinc-700"
-            >
-              {t}
-            </span>
-          ))}
-          {project.tech.length > 3 && (
-            <span className="inline-flex items-center px-1.5 py-0.5 rounded-md sm:rounded-lg text-[9px] sm:text-[10px] font-semibold bg-zinc-100 border border-zinc-200/40 text-zinc-500">
-              +{project.tech.length - 3}
-            </span>
-          )}
-        </div>
-
-        {/* Bottom Action Buttons: Both Demo and GitHub Repo Buttons */}
-        <div className="mt-auto pt-3.5 sm:pt-4 flex items-center gap-2 sm:gap-2.5">
+        {/* Bottom Action Buttons: Live / Details and GitHub / LinkedIn Repo Buttons */}
+        <div className="mt-auto pt-3 flex items-center gap-2 sm:gap-2.5">
           {/* Live Button */}
           {project.links?.live ? (
             <a

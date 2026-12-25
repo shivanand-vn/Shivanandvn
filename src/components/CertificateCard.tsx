@@ -50,26 +50,29 @@ export default function CertificateCard({
         {/* Soft dark vignette on image hover */}
         <div className="absolute inset-0 bg-black/10 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
 
-        {/* Top Left Status / Year Badge Overlay */}
-        <div className="pointer-events-none absolute top-1.5 left-1.5 sm:top-2.5 sm:left-3 z-10 flex items-center gap-1 sm:gap-1.5 rounded-full bg-zinc-950/85 backdrop-blur-md border border-emerald-500/30 px-1.5 sm:px-2.5 py-0.5 sm:py-1 text-[7px] xs:text-[7.5px] sm:text-[9.5px] font-bold tracking-tight text-emerald-400 shadow-lg">
-          <span className="relative flex h-1 w-1 sm:h-1.5 sm:w-1.5 flex-shrink-0">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-            <span className="relative inline-flex rounded-full h-1 w-1 sm:h-1.5 sm:w-1.5 bg-emerald-500" />
-          </span>
-          <span className="truncate">{year}</span>
-        </div>
-
-        {/* Top Right Award / Badge */}
-        {badge ? (
-          <div className="absolute top-1.5 right-1.5 sm:top-2.5 sm:right-3 z-10 flex items-center gap-0.5 sm:gap-1 rounded-full bg-amber-500/25 backdrop-blur-md border border-amber-500/40 px-1.5 sm:px-2.5 py-0.5 sm:py-1 text-[7px] xs:text-[7.5px] sm:text-[9.5px] font-bold text-amber-300 shadow-lg whitespace-nowrap">
-            <span className="text-[7.5px] sm:text-[9.5px]">🏆</span>
-            <span>{badge}</span>
+        {/* Top Badges Overlay Header */}
+        <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex items-center justify-between gap-1.5 p-1.5 sm:p-2.5">
+          {/* Status / Year Badge */}
+          <div className="flex items-center gap-1 sm:gap-1.5 rounded-full bg-zinc-950/85 backdrop-blur-md border border-emerald-500/30 px-1.5 sm:px-2.5 py-0.5 sm:py-1 text-[7px] xs:text-[7.5px] sm:text-[9.5px] font-bold tracking-tight text-emerald-400 shadow-lg shrink-0">
+            <span className="relative flex h-1 w-1 sm:h-1.5 sm:w-1.5 flex-shrink-0">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+              <span className="relative inline-flex rounded-full h-1 w-1 sm:h-1.5 sm:w-1.5 bg-emerald-500" />
+            </span>
+            <span className="truncate">{year}</span>
           </div>
-        ) : null}
+
+          {/* Top Right Award / Badge */}
+          {badge ? (
+            <div className="flex items-center gap-0.5 sm:gap-1 rounded-full bg-amber-500/25 backdrop-blur-md border border-amber-500/40 px-1.5 sm:px-2.5 py-0.5 sm:py-1 text-[7px] xs:text-[7.5px] sm:text-[9.5px] font-bold text-amber-300 shadow-lg whitespace-nowrap min-w-0 ml-auto">
+              <span className="text-[7.5px] sm:text-[9.5px] flex-shrink-0">🏆</span>
+              <span className="truncate">{badge}</span>
+            </div>
+          ) : null}
+        </div>
       </div>
 
       {/* Content Text Block */}
-      <div className="flex flex-1 flex-col p-3 sm:p-5 md:p-6">
+      <div className="flex flex-1 flex-col p-3 sm:p-5">
         {/* Category Eyebrow */}
         <div className="flex items-center justify-between gap-1.5">
           <span className="font-mono text-[9px] sm:text-[10px] md:text-[11px] font-extrabold uppercase tracking-wider text-cyan-500 truncate">

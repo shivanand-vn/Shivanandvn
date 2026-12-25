@@ -5,6 +5,25 @@ import CertificateCard from '../components/CertificateCard'
 import CertificateModal from '../components/CertificateModal'
 import { portfolio } from '../data/portfolio'
 
+function getGridItemClass(index: number, total: number) {
+  const classes: string[] = ['scroll-mt-28 flex flex-col lg:col-span-2']
+
+  if (total % 2 === 1 && index === total - 1) {
+    classes.push(
+      'col-span-2 w-full max-w-[calc(50%-5px)] sm:max-w-[calc(50%-0.5rem)] md:max-w-[calc(50%-0.75rem)] mx-auto lg:max-w-none lg:mx-0',
+    )
+  }
+
+  if (total % 3 === 1 && index === total - 1) {
+    classes.push('lg:col-start-3')
+  } else if (total % 3 === 2) {
+    if (index === total - 2) classes.push('lg:col-start-2')
+    if (index === total - 1) classes.push('lg:col-start-4')
+  }
+
+  return classes.join(' ')
+}
+
 export default function CertificationsSection() {
   const [selectedCert, setSelectedCert] = useState<
     | (typeof portfolio.certifications)[number]
@@ -59,11 +78,8 @@ export default function CertificationsSection() {
           <h3 className="mb-6 text-xs font-bold uppercase tracking-wider text-zinc-500 border-l-2 border-emerald-500 pl-3">
             Professional Recognition & Client Appreciations
           </h3>
-          <div className="grid grid-cols-2 gap-2.5 sm:gap-4 md:gap-6 lg:gap-8">
+          <div className="grid grid-cols-2 lg:grid-cols-6 gap-2.5 sm:gap-4 md:gap-6">
             {portfolio.appreciations.map((app, index) => {
-              const isLastSingle =
-                index === portfolio.appreciations.length - 1 &&
-                portfolio.appreciations.length % 2 === 1
               const isHighlighted = highlightedId === app.id
               return (
                 <motion.div
@@ -73,12 +89,7 @@ export default function CertificationsSection() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: '-50px' }}
                   transition={{ duration: 0.3, delay: index * 0.05 }}
-                  className={[
-                    'scroll-mt-28 flex flex-col',
-                    isLastSingle
-                      ? 'col-span-2 w-full max-w-[calc(50%-5px)] sm:max-w-[calc(50%-0.5rem)] md:max-w-[calc(50%-0.75rem)] lg:max-w-[calc(50%-1rem)] mx-auto'
-                      : '',
-                  ].join(' ')}
+                  className={getGridItemClass(index, portfolio.appreciations.length)}
                 >
                   <CertificateCard
                     title={app.title}
@@ -102,11 +113,8 @@ export default function CertificationsSection() {
           <h3 className="mb-6 text-xs font-bold uppercase tracking-wider text-zinc-500 border-l-2 border-purple-500 pl-3">
             Technical Certifications & Hackathons
           </h3>
-          <div className="grid grid-cols-2 gap-2.5 sm:gap-4 md:gap-6 lg:gap-8">
+          <div className="grid grid-cols-2 lg:grid-cols-6 gap-2.5 sm:gap-4 md:gap-6">
             {portfolio.certifications.map((cert, index) => {
-              const isLastSingle =
-                index === portfolio.certifications.length - 1 &&
-                portfolio.certifications.length % 2 === 1
               const certId = 'id' in cert ? (cert as { id: string }).id : undefined
               const isHighlighted = certId ? highlightedId === certId : false
 
@@ -118,12 +126,7 @@ export default function CertificationsSection() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: '-50px' }}
                   transition={{ duration: 0.3, delay: index * 0.05 }}
-                  className={[
-                    'scroll-mt-28 flex flex-col',
-                    isLastSingle
-                      ? 'col-span-2 w-full max-w-[calc(50%-5px)] sm:max-w-[calc(50%-0.5rem)] md:max-w-[calc(50%-0.75rem)] lg:max-w-[calc(50%-1rem)] mx-auto'
-                      : '',
-                  ].join(' ')}
+                  className={getGridItemClass(index, portfolio.certifications.length)}
                 >
                   <CertificateCard
                     title={cert.title}
