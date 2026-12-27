@@ -58,7 +58,7 @@ export const portfolio = {
       appreciationTargetId: 'appreciation-bkma',
     },
     {
-      title: 'Opsynera – Strategic Intelligence Advisory a Web page for Client engagement and Advertising',
+      title: 'Opsynera – Strategic Intelligence Advisory',
       tag: 'Web Platform',
       images: [
         { src: '/project-previews/opsynera-01.webp', alt: 'Opsynera landing page hero with interactive 3D Earth globe' },
