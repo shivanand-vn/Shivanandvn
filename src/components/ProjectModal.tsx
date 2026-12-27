@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { FiX, FiExternalLink, FiGithub, FiLinkedin, FiCheckCircle } from 'react-icons/fi'
+import { FiX, FiExternalLink, FiGithub, FiGlobe, FiLinkedin, FiCheckCircle } from 'react-icons/fi'
 import ProjectPreviewStrip from './ProjectPreviewStrip'
 import type { Project } from './FeaturedProject'
 
@@ -109,6 +109,21 @@ export default function ProjectModal({ isOpen, onClose, project }: Props) {
                   <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold tracking-tight text-zinc-900">
                     {project.title}
                   </h2>
+
+                  {project.links?.live ? (
+                    <a
+                      href={project.links.live}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title={project.links.live}
+                      className="inline-flex w-fit max-w-full items-center gap-1.5 text-xs sm:text-sm font-medium text-emerald-600 hover:text-emerald-500 hover:underline transition-colors"
+                    >
+                      <FiGlobe className="h-3.5 w-3.5 flex-shrink-0" />
+                      <span className="truncate">
+                        {project.links.live.replace(/^https?:\/\/(www\.)?/, '').replace(/\/+$/, '')}
+                      </span>
+                    </a>
+                  ) : null}
                 </div>
 
                 {/* Image Showcase */}
