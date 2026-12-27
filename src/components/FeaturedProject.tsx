@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { FiExternalLink, FiGithub, FiLinkedin } from 'react-icons/fi'
+import { FiExternalLink, FiGithub, FiGlobe, FiLinkedin } from 'react-icons/fi'
 import ProjectPreviewStrip from './ProjectPreviewStrip'
 
 export type Project = {
@@ -117,6 +117,23 @@ export default function FeaturedProject({ project, onOpenDetails, className }: P
         <h3 className="text-sm sm:text-base font-bold tracking-tight text-zinc-900 group-hover:text-emerald-500 transition-colors leading-snug">
           {project.title}
         </h3>
+
+        {/* Live Application Link */}
+        {project.links?.live ? (
+          <a
+            href={project.links.live}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={(e) => e.stopPropagation()}
+            title={project.links.live}
+            className="mt-1 inline-flex w-fit max-w-full items-center gap-1 text-xs font-medium text-emerald-600 hover:text-emerald-500 hover:underline transition-colors"
+          >
+            <FiGlobe className="h-3 w-3 flex-shrink-0" />
+            <span className="truncate">
+              {project.links.live.replace(/^https?:\/\/(www\.)?/, '').replace(/\/+$/, '')}
+            </span>
+          </a>
+        ) : null}
 
         {/* Bottom Action Buttons: Live / Details and GitHub / LinkedIn Repo Buttons */}
         <div className="mt-auto pt-3 flex items-center gap-2 sm:gap-2.5">
