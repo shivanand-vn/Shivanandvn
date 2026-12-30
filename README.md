@@ -50,7 +50,7 @@ This portfolio is crafted from the ground up to provide a smooth, fluid user exp
 | **Vehicle Dent Detection** | Deep Learning / AI | Python, TensorFlow, Keras, OpenCV, MobileNetV2 | Automated automotive damage appraisal with 88% validation accuracy for insurance claim pipelines. |
 | **PharmIQ** | Enterprise ERP | Python, CustomTkinter, MySQL, ReportLab | Comprehensive pharmaceutical distribution ERP with GST billing, batch tracking, and low-stock alerts. |
 | **UI MasterLine 2025** | UI / UX Design | Figma, Modern Design System | 🏆 **Best Performer Award** • Advanced student & teacher management system interface designed for optimal accessibility. |
-| **Smart Waste Management** | IoT & AI/ML | ESP32, Firebase, Blynk, AI/ML | 🏆 **INCOMEX 2026 Selection** • Real-time bin level tracking, and automated waste classification. |
+| **Smart Waste Management** | IoT & AI/ML | ESP32, Firebase, Blynk, AI/ML | 🏆 **INCOMEX 2026 Selection** • Real-time bin level tracking. |
 
 ---
 
